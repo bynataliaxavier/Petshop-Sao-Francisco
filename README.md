@@ -238,3 +238,4 @@ animais
 - É necessário executar `database.sql` antes de iniciar a aplicação.
 - A consulta ao ViaCEP depende de conexão com a internet; os CRUDs locais não dependem da API.
 - O projeto foi preparado para Java 21 e Connector/J 9.3.0.
+- Número final da matrícula: 0040
